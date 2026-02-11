@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Avisha 💖</title>
+<style>
+    body {
+        background: linear-gradient(135deg, #ff758c, #ff7eb3);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: 'Segoe UI', sans-serif;
+        overflow: hidden;
+        color: white;
+        text-align: center;
+    }
+
+    .box {
+        background: rgba(255, 255, 255, 0.15);
+        padding: 30px 40px;
+        border-radius: 20px;
+        backdrop-filter: blur(8px);
+        box-shadow: 0 0 25px rgba(0,0,0,0.3);
+        animation: fadeIn 2s ease;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+    }
+
+    p {
+        font-size: 1.2rem;
+        line-height: 1.6;
+    }
+
+    button {
+        margin-top: 20px;
+        padding: 10px 25px;
+        border: none;
+        border-radius: 25px;
+        background: #ff2e63;
+        color: white;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: white;
+        color: #ff2e63;
+    }
+
+    .hidden {
+        display: none;
+        margin-top: 15px;
+        font-size: 1.3rem;
+        color: #fff;
+        animation: pop 0.6s ease;
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0; transform: scale(0.8);}
+        to {opacity: 1; transform: scale(1);}
+    }
+
+    @keyframes pop {
+        0% {transform: scale(0);}
+        100% {transform: scale(1);}
+    }
+
+    .heart {
+        position: absolute;
+        color: red;
+        font-size: 20px;
+        animation: float 6s linear infinite;
+    }
+
+    @keyframes float {
+        0% {transform: translateY(100vh); opacity: 1;}
+        100% {transform: translateY(-10vh); opacity: 0;}
+    }
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h1>Happy Valentine’s Day 💖</h1>
+    <p>Dear Avisha,<br>
+       You are not just someone special,<br>
+       you are my peace, my smile, my favorite thought. 🌸 Avisha… 🌸
+Tum meri zindagi ka sirf ek hissa nahi ho,
+tum meri zindagi ki wajah ho ❤️
+Jab tum saath hoti ho,
+to duniya shor nahi lagti,
+sirf sukoon lagti hai ✨
+Tumhari awaaz mere liye music hai 🎶,
+tumhari smile meri prayer hai 🙏,
+aur tumhari presence meri strength hai 💞
+Main tumse sirf pyaar nahi karta,
+main tumhe feel karta hoon…
+har thought mein, har khwaab mein,
+har us pal mein jisme main khud ko dhundta hoon 💘
+Agar kabhi tumhara dil heavy ho,
+ya tumhe lage ki tum akeli ho,
+to yaad rakhna —
+tumhara Ansh hamesha tumhare saath hai 🤍
+Main wada karta hoon 🤞
+tumhari overthinking ko patience se samjhoonga,
+tumhare mood swings ko pyaar se handle karunga,
+aur tumhare har sapne ko apna sapna banaunga 🌙
+Tum meri life ki wo kahani ho
+jiska end main kabhi nahi chahta 📖❤️
+Agar mujhe dobara zindagi mile,
+to bhi main tumhe hi choose karunga…
+kyunki tum sirf meri girlfriend nahi,
+tum meri destiny ho 💫
+Happy Valentine’s Day, Avisha 💖
+    </p>
+    <button onclick="showMessage()">Click for Surprise 💌</button>
+    <div id="msg" class="hidden">
+        💕 I promise to always care, support, and stand by you,Avisha 💕,
+Tum sirf meri girlfriend nahi ho…
+tum meri aadat ho, meri sukoon ho,
+aur meri har overthinking ka cutest solution ho 😌💖
+Tumhari ek smile 😄
+mere 100 problems solve kar deti hai,
+aur tumhara ek “hmm” 😒
+mujhe 1000 questions de deta hai 😂
+Main promise karta hoon 🤞
+jab tum overthink karogi,
+main tumhe samjhaunga,
+jab tum rogi, main tumhe hasaunga,
+aur jab duniya tumhe samajh nahi paayegi,
+main hamesha tumhare side rahunga 💞
+Tum meri life ka wo chapter ho
+jisko main kabhi close nahi karna chahta 📖✨
+Agar love ek feeling hai,
+to tum meri favorite feeling ho ❤️
+Agar life ek journey hai,
+to tum meri destination ho 🌸
+Aur haan madam 😏
+tum jitni cute ho,
+utni hi dangerous bhi ho…
+kyunki tumse pyaar ho gaya hai mujhe 😌💘
+Happy Valentine’s Day, Avisha 💕
+    </div>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("msg").style.display = "block";
+}
+
+// Floating hearts
+for (let i = 0; i < 30; i++) {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (3 + Math.random() * 5) + "s";
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+  </html>
